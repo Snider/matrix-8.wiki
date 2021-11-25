@@ -12,7 +12,4 @@ Each member will take the encrypted message sent to their 8pac and encrypt their
 
 During the course of the voting and prior to submition, any member can adjust their vote & textual feedback but adding another layer.
 
-Once the 8pac is happy then the contextual vote bundle is sealed and submited to the chain.
-
-
 Once the round of a 8pac has finalised the system will store that result within a sparse octree that is used to create the connensous block.
